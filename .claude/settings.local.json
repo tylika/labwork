@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Recurse -Directory \"C:\\\\Users\\\\Tylika\\\\Desktop\\\\ffffffffffffff\\\\огкг\\\\labwork\\\\isothetic_intersection\" | ForEach-Object { $_.FullName })",
+      "PowerShell($env:PYTHONIOENCODING=\"utf-8\"; python -c \"import pytest; print\\('pytest', pytest.__version__\\)\" 2>&1 | Out-String)",
+      "PowerShell(python -m pip install --quiet pytest 2>&1 | Out-String)",
+      "Bash(python -c \"import sys; print\\(sys.version\\)\")",
+      "Bash(python -m pytest -x --tb=short)",
+      "Bash(python -c ' *)",
+      "Bash(python -m pytest tests/test_polygon_intersection.py -x --tb=short)",
+      "Bash(python -m pytest tests/ --tb=short)",
+      "Bash(python -m pytest tests/test_geometry.py -v)",
+      "Bash(python -m pytest tests/test_polygon_intersection_advanced.py -v)",
+      "Bash(python -m pytest tests/)",
+      "Bash(python main.py)"
+    ]
+  }
+}
